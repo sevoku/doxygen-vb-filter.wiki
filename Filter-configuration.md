@@ -26,7 +26,7 @@ leadingNamespace=1;
 
 ####UnixLineBreaks
 
-If your sources are stored with default windows line breaks [CR+LF] (usually the case for VB files)
+If your sources are stored with default windows line breaks \[CR+LF\] (usually the case for VB files)
 and your doxygen installation is on Linux, then set this to 1.
 
 On Windows this option has no effect.
