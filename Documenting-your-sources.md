@@ -27,9 +27,9 @@ Different comment blocks can be separated by empty lines.
 
 All tags (supported by Doxygen) can be used as usual:
 
-* Visual Studio 2005+ XML Commands
-* default Doxygen commands
-* Doxygen HTML commands 
+* [Visual Studio 2005+ XML Commands](http://www.stack.nl/~dimitri/doxygen/xmlcmds.html)
+* [default Doxygen commands](http://www.stack.nl/~dimitri/doxygen/commands.html)
+* [Doxygen HTML commands](http://www.stack.nl/~dimitri/doxygen/htmlcmds.html)
 
 ##Class/Member description
 
