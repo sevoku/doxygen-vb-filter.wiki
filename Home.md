@@ -17,7 +17,7 @@ The vbfilter.awk script is a AWK script, which can be executed using [gawk](http
 ##Documentation
 
 1. [[Features and Limitations]]
-2. [[Installation]]
+2. [[Requirements]]
 3. [[Environment Setup]]
 4. [[Filter configuration]]
 5. [[Documenting your sources]]
