@@ -11,7 +11,7 @@ To checkout this repository using git inside your project folder:
 The package includes some examples and a preconfigured layout, optimized for VB project. Read more about layouts and how to customize them in the [Doxygen manual](http://www.stack.nl/~dimitri/doxygen/customize.html).
 
 ###Gawk (Windows)
-When you are running Windows, you should copy `gawk.exe` to `Doc\gawk.exe` (see [[Prerequisites]])
+When you are running Windows, you should copy `gawk.exe` to `Doc\gawk.exe` (see [[Requirements]])
 
 ##Create a Doxyfile (Doxygen configuration)
 You can create a new Doxyfile from scratch using [Doxywizard](http://www.stack.nl/~dimitri/doxygen/manual/doxywizard_usage.html), or use one of the preconfigured Doxyfiles from the VB filter archive ([for Windows](../blob/master/Doxyfile.windows) or [for Linux](../blob/master/Doxyfile.linux)).
