@@ -21,3 +21,18 @@ The vbfilter.awk script is a AWK script, which can be executed using [gawk](http
 3. [[Environment Setup]]
 4. [[Filter configuration]]
 5. [[Documenting your sources]]
+
+##Credits
+
+Thanks got to:
+
+* Dimitri van Heesch for the wonderful documentation system Doxygen
+* Mathias Henze for the inspiration for my work
+* Mangala Sadhu Sangeet Singh for fixing apostrophe handling
+* Patrick Kursawe for adding nested classes support and overall optimization of the parser 
+
+##License
+
+Copyright © 2010-2015 by Vsevolod Kukol (sevo (at) sevo (dot) org)
+
+This program is free software; you can redistribute it and/or modify it under the terms of the  GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version. 
