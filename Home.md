@@ -4,7 +4,7 @@ Classic VB and VB.NET code syntax to a C#-like syntax, so it can be read and und
 
 It is inspired by the Visual Basic (classic) filter script written
 by Mathias Henze. More information about his script can be found in
-the [Helper Tools section](http://www.stack.nl/~dimitri/doxygen/helpers.html) on the Doxygen homepage. 
+the [Helper Tools section](http://www.stack.nl/~dimitri/doxygen/helpers.html#doxfilt_vb) on the Doxygen homepage. 
 
 ##How does it work
 
