@@ -157,3 +157,10 @@ path of your project folder.
 ```
 STRIP_FROM_PATH        = /path/to/project
 ```
+
+
+###HAVE_DOT
+Set to YES, to enable Graphs in the documentation. GraphViz (see [[Requirements]]) has to be installed for this feature.
+```
+HAVE_DOT               = YES
+```
